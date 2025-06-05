@@ -16,8 +16,6 @@ import (
 	"github.com/mfreeman451/goflow2/v2/utils/templates"
 )
 
-
-
 type flowpipe struct {
 	format    format.FormatInterface
 	transport transport.TransportInterface
