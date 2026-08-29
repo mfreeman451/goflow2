@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"log"
 
+	"github.com/mfreeman451/goflow2/v2/transport"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
-	"github.com/mfreeman451/goflow2/v2/transport"
 )
 
 // Driver implements the GoFlow2 transport interface for NATS JetStream.
